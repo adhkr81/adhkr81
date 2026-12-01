@@ -26,7 +26,7 @@ Full Stack Cloud Engineer & Solutions Architect building production web applicat
 
 **Cloud, Data & Infrastructure**
 <div style="display: inline-block">
-  <img align="center" height="30" width="40" alt="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+  <img align="center" height="30" width="40" alt="AWS" src="https://cdn.simpleicons.org/amazonwebservices/FF9900">
   <img align="center" height="30" width="40" alt="Google Cloud" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg">
   <img align="center" height="30" width="40" alt="Firebase" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg">
   <img align="center" height="30" width="40" alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
