@@ -4,8 +4,6 @@
 
 ### About me: <br>
 
-💻 I'm a software engineer passionate about web development <br>
-🎙 I'm talking about [React, Node, MongoDB, Express (MERN)] <br>
 <div style="display: inline_block"><br>
   <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
